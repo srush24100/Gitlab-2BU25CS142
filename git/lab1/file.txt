@@ -1,0 +1,2 @@
+My First Git Repository
+PS1='User \w $ '

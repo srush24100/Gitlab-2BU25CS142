@@ -1,0 +1,8 @@
+base application code
+Feature A:Login Module
+Feature B:student registration
+<<<<<<< HEAD
+Feature C:attendance module
+Feature D:Fee management
+=======
+>>>>>>> b6339b0 (Add student registration)
